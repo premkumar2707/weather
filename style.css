@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #001f3f, #0074d9);
+  transition: background 2s ease-in-out;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 20px;
+}
+
+.input-section {
+  margin: 20px 0;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #ffb400;
+  color: #222;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.forecast {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.day-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  margin: 10px;
+  padding: 15px;
+  width: 220px;
+  backdrop-filter: blur(10px);
+}
+
+.day-card h3 {
+  font-size: 1rem;
+  color: #ffe66d;
+}
+
+.time-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  margin: 5px 0;
+  padding: 5px 10px;
+}
+
+.time {
+  width: 40px;
+  font-size: 0.8rem;
+}
+
+.temp {
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 0.75rem;
+}
+
+/* ☀️ Sun and 🌙 Moon styles */
+.sun,
+.moon {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  border-radius: 50%;
+  animation: rotate 20s linear infinite;
+}
+
+.sun {
+  background: radial-gradient(circle, #ffd700 40%, #ff9900 80%);
+  box-shadow: 0 0 40px #ffae00;
+}
+
+.moon {
+  background: radial-gradient(circle, #f1f1f1 40%, #bdbdbd 80%);
+  box-shadow: 0 0 25px #f1f1f1;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
